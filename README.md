@@ -49,6 +49,4 @@ SmartStock/
    ```
 3. Open the **Upload Data** page in the app and upload the downloaded dataset (CSV or XLSX).
 
-## Report
 
-The PDF report describing the algorithms and graphical user interfaces is included in this repository.
